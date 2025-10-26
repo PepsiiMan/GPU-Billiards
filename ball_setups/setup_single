@@ -1,0 +1,11 @@
+# Particle Setup: One single moving particle
+#
+BALLS 1
+POSITIONS
+0.1 0.6250000 1.0000 
+VELOCITIES
+0.50000 0.00000 0.0000
+MASSES
+0.15
+RADII
+0.025000
